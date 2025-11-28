@@ -1,0 +1,26 @@
+# Operating system
+.DS_Store
+Thumbs.db
+
+# IDE / tooling
+.idea/
+.vscode/
+*.iml
+
+# Environment / secrets
+.env
+.env.*
+
+# Dependencies / vendors
+vendor/
+composer.lock
+
+# Logs and runtime files
+*.log
+*.sql
+db-error.txt
+shop/db-error.txt
+
+# Uploaded assets
+shop/uploads/
+
